@@ -33,36 +33,40 @@ El usuario puede registrarse y luego iniciar sesión.
 
 ## Instalación
 1. Clonar el repositorio
+   
     git clone https://github.com/jmestasg/Panel-Gestion-Licoreria.git
 
-2. Ingresar al directorio del proyecto
+3. Ingresar al directorio del proyecto
+
     cd Panel-Gestion-Licoreria
 
-3. Instalar dependencias de PHP
+4. Instalar dependencias de PHP
+   
     composer install
     
-4. Copiar el archivo de entorno
+5. Copiar el archivo de entorno
+   
     cp .env.example .env
 
-5. Generar la clave de la aplicación
+6. Generar la clave de la aplicación
 
     php artisan key:generate
 
-6. Configurar la base de datos en el archivo .env
+7. Configurar la base de datos en el archivo .env
 
     DB_DATABASE=licoreria
     DB_USERNAME=root
     DB_PASSWORD=
 
-7. Ejecutar migraciones
+8. Ejecutar migraciones
 
     php artisan migrate
 
-8. Ejecutar el servidor de desarrollo
+9. Ejecutar el servidor de desarrollo
 
     php artisan serve
 
-9. Acceder al sistema desde el navegador
+10. Acceder al sistema desde el navegador
 
     http://127.0.0.1:8000
 
