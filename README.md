@@ -1,5 +1,5 @@
 
-# Sistema de Gestión de Licorería – ¿Qué Pasó Ayer?
+# Sistema de Gestión de Licorería – Qué Pasó Ayer?
 
 Proyecto desarrollado en Laravel con autenticación para la gestión de una licorería.
 
